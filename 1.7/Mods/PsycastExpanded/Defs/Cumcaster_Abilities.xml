@@ -84,7 +84,7 @@
     </targetingParameters>
     <durationTime>15000</durationTime>
     <durationTimeStatFactors>
-      <PsychicSensitivity>0.5</PsychicSensitivity>
+      <PsychicSensitivity>0.25</PsychicSensitivity>
     </durationTimeStatFactors>
     <showUndrafted>false</showUndrafted>
     <modExtensions>

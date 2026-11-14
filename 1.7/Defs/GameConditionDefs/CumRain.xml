@@ -3,7 +3,7 @@
 
   <GameConditionDef>
     <defName>RJWUC_CumRain</defName>
-    <conditionClass>GameCondition_ForceWeather</conditionClass>
+    <conditionClass>RJW_Unleashed_Combat.GameCondition_CumRain</conditionClass>
     <weatherDef>RJWUC_CumRain</weatherDef>
     <label>Cum rain</label>
     <description>A bizarre weather - it is raining cum down on this region. Outdoor terrain and items are being coated in it.</description>

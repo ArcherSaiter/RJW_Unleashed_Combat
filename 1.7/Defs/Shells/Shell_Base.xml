@@ -82,16 +82,6 @@
   </DamageDef>
 
   <ThingDef Name="RJW_U_GeneticShellBase" ParentName="RJW_Unleashed_ShellBase" Abstract="True">
-    <comps>
-      <li Class="CompProperties_Explosive">
-        <explosiveRadius>9.9</explosiveRadius>
-        <explosiveExpandPerStackcount>0.4</explosiveExpandPerStackcount>
-        <startWickHitPointsPercent>0.7</startWickHitPointsPercent>
-        <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
-        <explosionEffect>ExtinguisherExplosion</explosionEffect>
-        <wickTicks>30~60</wickTicks>
-      </li>
-    </comps>
   </ThingDef>
 
   <RecipeDef Name="RJW_U_ShellRecipeBase" Abstract="True">

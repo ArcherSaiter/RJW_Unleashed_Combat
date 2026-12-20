@@ -4,7 +4,7 @@
   <VEF.Abilities.AbilityDef ParentName="VPE_PsycastBase">
     <defName>RJW_VPE_LustSpike</defName>
     <label>lust spike</label>
-    <description>Condenses casters lewd thoughts into a psychic lancing bolt of pure lust, slamming into a target and igniting their desire.</description>
+    <description>Condenses caster's lewd thoughts into a psychic lancing bolt of pure lust, slamming into a target and igniting their desire.</description>
     <iconPath>Abilities/Lustshaper/LustSpike</iconPath>
     <abilityClass>RJW_Unleashed_VPE.Ability_LustSpike</abilityClass>
     <castTime>30</castTime>
@@ -156,7 +156,7 @@
   <VEF.Abilities.AbilityDef ParentName="VPE_PsycastBase">
     <defName>RJW_VPE_PheromoneCrystal</defName>
     <label>pheromonous crystal</label>
-    <description>Manifest a temporary crystal of concentrated pheromones that instill lewd thoughts in anyone passig by.</description>
+    <description>Manifest a temporary crystal of concentrated pheromones that instill lewd thoughts in anyone passing by.</description>
     <iconPath>Abilities/Lustshaper/PheromoneCrystal</iconPath>
     <abilityClass>VEF.Abilities.Ability_SpawnBuilding</abilityClass>
     <castTime>30</castTime>
@@ -348,7 +348,6 @@
       <li Class="VEF.Abilities.AbilityExtension_Hediff">
         <hediff>RJW_VPE_LustStormSource</hediff>
         <applyToCaster>true</applyToCaster>
-		<durationMultiplier>PsychicSensitivity</durationMultiplier>
       </li>
     </modExtensions>
   </VEF.Abilities.AbilityDef>

@@ -66,9 +66,6 @@
         <hediffEffect>Hediff_AphrodisiacCovered</hediffEffect>
         <severity>1.0</severity>
         <considerBodysize>false</considerBodysize>
-        <triggerSourceEffectLinkEx></triggerSourceEffectLinkEx>
-        <triggerTransformationAddon></triggerTransformationAddon>
-        <transformationMagnitude></transformationMagnitude>
       </li>
     </modExtensions>
   </DamageDef>

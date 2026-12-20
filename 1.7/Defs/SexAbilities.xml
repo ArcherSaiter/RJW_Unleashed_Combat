@@ -249,7 +249,7 @@
         <canTargetHumans>true</canTargetHumans>
         <canTargetAnimals>false</canTargetAnimals>
         <canTargetMechs>false</canTargetMechs>
-        <canTargetSelf>true</canTargetSelf>
+        <canTargetSelf>false</canTargetSelf>
         <canTargetBuildings>false</canTargetBuildings>
         <canTargetLocations>false</canTargetLocations>
       </targetParams>

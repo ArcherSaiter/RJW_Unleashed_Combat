@@ -278,11 +278,14 @@
 		</value>
 	</Operation>
 
-	<Operation Class="PatchOperationAdd">
-		<xpath>Defs/ThingDef[defName="RJW_Shell_Aphrodisiac" or defName="RJW_Shell_Cum" or defName="RJW_U_ShellDollification" or defName="RJW_U_ShellFuckmeatification" or defName="RJW_U_ShellFurryfication" or defName="RJW_U_ShellGayBomb" or defName="RJW_U_XenogeneticWarhead"]/comps</xpath>
-		<value>
-			<li Class="CompProperties_Forbiddable"/>
-		</value>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="RJW_Shell_Aphrodisiac" or defName="RJW_Shell_Cum" or defName="RJW_U_ShellDollification" or defName="RJW_U_ShellFuckmeatification" or defName="RJW_U_ShellFurryfication" or defName="RJW_U_ShellGayBomb" or defName="RJW_U_XenogeneticWarhead"]/comps/li[@Class="CompProperties_Forbiddable"]</xpath>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="RJW_Shell_Aphrodisiac" or defName="RJW_Shell_Cum" or defName="RJW_U_ShellDollification" or defName="RJW_U_ShellFuckmeatification" or defName="RJW_U_ShellFurryfication" or defName="RJW_U_ShellGayBomb" or defName="RJW_U_XenogeneticWarhead"]/comps</xpath>
+			<value>
+				<li Class="CompProperties_Forbiddable"/>
+			</value>
+		</nomatch>
 	</Operation>
 
 </Patch>

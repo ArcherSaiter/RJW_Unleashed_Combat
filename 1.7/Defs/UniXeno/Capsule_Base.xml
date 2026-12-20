@@ -2,7 +2,6 @@
 <Defs>
 
    <ThingDef Abstract="True" Name="RJW_U_GeneticCapsuleBase">
-     <defName>RJW_U_GeneticCapsuleBase</defName>
      <category>Item</category>
      <thingClass>ThingWithComps</thingClass>
      <statBases>
@@ -13,7 +12,6 @@
 	 <thingCategories>
       <li>ItemsMisc</li>
      </thingCategories>
-	 <category>Item</category>
      <drawerType>MapMeshOnly</drawerType>
 	 <selectable>true</selectable>
      <altitudeLayer>Item</altitudeLayer>
@@ -27,7 +25,6 @@
    </ThingDef>
 
    <RecipeDef Abstract="True" Name="RJW_U_GeneticCapsuleBaseRecipe">
-     <defName>RJW_U_GeneticCapsuleBaseRecipe</defName>
      <workAmount>400</workAmount>
      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
      <effectWorking>Cook</effectWorking>

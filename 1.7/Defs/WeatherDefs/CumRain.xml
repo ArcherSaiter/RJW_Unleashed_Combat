@@ -18,7 +18,7 @@
     <weatherThought>SoakingWet</weatherThought>
     <rainRate>1</rainRate>
     <moveSpeedMultiplier>0.9</moveSpeedMultiplier>
-    <durationRange>120000~300000</durationRange>
+    <durationRange>16000~30000</durationRange>
     <ambientSounds>
       <li>Ambient_Rain</li>
     </ambientSounds>

@@ -12,7 +12,13 @@
     </graphicData>
     <comps>
       <li Class="CompProperties_Explosive">
+        <explosiveRadius>9.9</explosiveRadius>
         <explosiveDamageType>RJW_U_FuckmeatificationShell</explosiveDamageType>
+        <explosiveExpandPerStackcount>0.4</explosiveExpandPerStackcount>
+        <startWickHitPointsPercent>0.7</startWickHitPointsPercent>
+        <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+        <explosionEffect>ExtinguisherExplosion</explosionEffect>
+        <wickTicks>30~60</wickTicks>
       </li>
     </comps>
     <projectileWhenLoaded>RJW_U_BulletShellFuckmeatification</projectileWhenLoaded>

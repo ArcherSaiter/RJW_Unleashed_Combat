@@ -67,9 +67,6 @@
 		<hediffEffect>Hediff_ThickCumCovered</hediffEffect> <!--hediffDef to give every damaged pawn-->
 		<severity>1.0</severity> <!--default severity for hediffEffect-->
 		<considerBodysize>false</considerBodysize> <!--adjust severity by bodysize?-->
-		<triggerSourceEffectLinkEx></triggerSourceEffectLinkEx> <!--ThingDef for SourceEffectLinkEx-->
-		<triggerTransformationAddon></triggerTransformationAddon> <!--ThingDef for TransformationAddon-->
-		<transformationMagnitude></transformationMagnitude> <!--number of times the TransformationAddon should be applied-->
       </li>
     </modExtensions>
   </DamageDef>

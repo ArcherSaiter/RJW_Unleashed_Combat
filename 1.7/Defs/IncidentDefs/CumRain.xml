@@ -14,7 +14,7 @@
     <letterDef>NeutralEvent</letterDef>
     <baseChance>0.3</baseChance>
     <minRefireDays>14</minRefireDays>
-    <durationDays>2~5</durationDays>
+    <durationDays>0.5~2</durationDays>
   </IncidentDef>
 
 </Defs>

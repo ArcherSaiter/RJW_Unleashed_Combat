@@ -5,6 +5,10 @@
     <defName>RJWUC_CumRain</defName>
     <label>cum rain</label>
     <isBad>true</isBad>
+    <!-- Vanilla's random forced-weather lottery (GameCondition_ForceWeather.RandomizeSettings) picks any isBad def
+      with this flag left true, and would then manage cum rain with the bare base class - i.e. without our End()
+      hook that releases the weather. The condition is only ever started by our incident/psycast defs. -->
+    <canOccurAsRandomForcedEvent>false</canOccurAsRandomForcedEvent>
     <description>It is raining cum. The air is thick and sticky, and everything left out in the open is soon coated in a layer of it.</description>
     <temperatureRange>-999~999</temperatureRange>
     <windSpeedFactor>1.5</windSpeedFactor>
@@ -14,7 +18,7 @@
     <weatherThought>SoakingWet</weatherThought>
     <rainRate>1</rainRate>
     <moveSpeedMultiplier>0.9</moveSpeedMultiplier>
-    <durationRange>120000~300000</durationRange>
+    <durationRange>16000~30000</durationRange>
     <ambientSounds>
       <li>Ambient_Rain</li>
     </ambientSounds>

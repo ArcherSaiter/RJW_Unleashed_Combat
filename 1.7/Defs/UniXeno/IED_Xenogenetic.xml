@@ -44,7 +44,6 @@
     <researchPrerequisites>
       <li>IEDs</li>
     </researchPrerequisites>
-    <uiOrder>45</uiOrder>
     <costList>
       <RJW_U_XenogeneticWarhead>1</RJW_U_XenogeneticWarhead>
     </costList>

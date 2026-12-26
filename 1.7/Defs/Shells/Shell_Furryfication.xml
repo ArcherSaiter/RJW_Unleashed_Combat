@@ -12,7 +12,13 @@
     </graphicData>
     <comps>
       <li Class="CompProperties_Explosive">
+        <explosiveRadius>9.9</explosiveRadius>
         <explosiveDamageType>RJW_U_FurryficationShell</explosiveDamageType>
+        <explosiveExpandPerStackcount>0.4</explosiveExpandPerStackcount>
+        <startWickHitPointsPercent>0.7</startWickHitPointsPercent>
+        <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+        <explosionEffect>ExtinguisherExplosion</explosionEffect>
+        <wickTicks>30~60</wickTicks>
       </li>
     </comps>
     <projectileWhenLoaded>RJW_U_BulletShellFurryfication</projectileWhenLoaded>
@@ -96,7 +102,6 @@
 			<li MayRequire="vegapnk.rjw.genes">rjw_genes_orgasm_rush</li>
 			<li MayRequire="vegapnk.rjw.genes">rjw_genes_sex_tamer</li>
 			<li MayRequire="archersaiter.rjw.traits">RJW_Traits_Insatiable_Gene</li>
-			<li>ChemicalDependency_GoJuice</li>
 		</uniGeneset>
       </li>
     </modExtensions>
